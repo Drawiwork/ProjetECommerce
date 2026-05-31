@@ -1,0 +1,12 @@
+src/main/java/com/ecommerce/model/produit/Produit.java
+src/main/java/com/ecommerce/model/produit/ProduitAlimentaire.java
+src/main/java/com/ecommerce/model/produit/ProduitElectronique.java
+src/main/java/com/ecommerce/model/commande/CommandeNormale.java
+src/main/java/com/ecommerce/model/commande/Payable.java
+src/main/java/com/ecommerce/model/commande/CommandeExpress.java
+src/main/java/com/ecommerce/model/commande/Commande.java
+src/main/java/com/ecommerce/model/Client.java
+src/main/java/com/ecommerce/collection/FileAttenteCommandes.java
+src/main/java/com/ecommerce/collection/Catalogue.java
+src/main/java/com/ecommerce/service/StatistiquesService.java
+src/main/java/com/ecommerce/Main.java
